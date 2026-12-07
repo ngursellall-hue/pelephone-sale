@@ -66,6 +66,74 @@
           '</div>' +
         '</section>'
     },
+    'next-400': {
+      title: '400GB NEXT',
+      price: '39.9 ₪ לחודש',
+      html:
+        '<section class="modal__section">' +
+          '<h3 class="modal__section-title">1. תנאי התוכנית</h3>' +
+          '<div class="modal__section-text">' +
+            '<p>התכנית כוללת 3500 דקות ו-SMS ו-400GB בחודש.</p>' +
+            '<p>גלישה חופשית באפליקציות AI ורשתות חברתיות</p>' +
+          '</div>' +
+        '</section>' +
+        '<section class="modal__section">' +
+          '<h3 class="modal__section-title">2. מחיר</h3>' +
+          '<div class="modal__section-text">' +
+            '<p>39.9 ש"ח לחודש למנוי — מחיר קבוע ל-3 שנים</p>' +
+            '<p>לאחר 3 שנים: 69.9 ₪ לחודש</p>' +
+          '</div>' +
+        '</section>' +
+        '<section class="modal__section">' +
+          '<h3 class="modal__section-title">3. הטבת חו"ל</h3>' +
+          '<div class="modal__section-text">' +
+            '<p>הטבה חד פעמית של 100 ₪ לרכישת חבילת חו"ל</p>' +
+            '<p>ההטבה בתוקף מיום העסקים הבא מההצטרפות למסלול, וניתנת למימוש עד 6 חודשים</p>' +
+          '</div>' +
+        '</section>' +
+        '<section class="modal__section">' +
+          '<h3 class="modal__section-title">4. פרטים נוספים</h3>' +
+          '<div class="modal__section-text">' +
+            '<p>כרטיס SIM ללא עלות</p>' +
+            '<p class="modal__note">* כפופים לתנאי המסלול המעודכנים בחברת פלאפון. ללא התחייבות. מחירים כוללים מע"מ.</p>' +
+          '</div>' +
+        '</section>'
+    },
+    '5g-next-plus-1000': {
+      title: '5G 1000GB NEXT Plus',
+      price: '49.9 ₪ לחודש',
+      html:
+        '<section class="modal__section">' +
+          '<h3 class="modal__section-title">1. תנאי התוכנית</h3>' +
+          '<div class="modal__section-text">' +
+            '<p>התכנית כוללת 5000 דקות ו-SMS ו-1000GB בחודש. | גלישה בדור 5</p>' +
+            '<p>גלישה חופשית באפליקציות AI ורשתות חברתיות</p>' +
+          '</div>' +
+        '</section>' +
+        '<section class="modal__section">' +
+          '<h3 class="modal__section-title">2. מחיר</h3>' +
+          '<div class="modal__section-text">' +
+            '<p>49.9 ש"ח לחודש למנוי — מחיר קבוע ל-3 שנים</p>' +
+            '<p>לאחר 3 שנים: 69.9 ₪ לחודש</p>' +
+          '</div>' +
+        '</section>' +
+        '<section class="modal__section">' +
+          '<h3 class="modal__section-title">3. חבילת חו"ל כלולה</h3>' +
+          '<div class="modal__section-text">' +
+            '<p>כל חודש לשימוש בחו"ל: 2GB גלישה, 30 דקות ו-30 SMS</p>' +
+            '<p>גלישה במדינות נבחרות. דקות ו-SMS — בכל העולם</p>' +
+            '<p>החבילה מתחדשת כל חודש. עם סיום נפח הגלישה הכלול הגלישה תיעצר</p>' +
+            '<p>עם סיום הדקות הכלולות החיוב לפי תעריפון פלאפון חו"ל</p>' +
+          '</div>' +
+        '</section>' +
+        '<section class="modal__section">' +
+          '<h3 class="modal__section-title">4. פרטים נוספים</h3>' +
+          '<div class="modal__section-text">' +
+            '<p>כרטיס SIM ללא עלות</p>' +
+            '<p class="modal__note">* כפופים לתנאי המסלול המעודכנים בחברת פלאפון. ללא התחייבות. מחירים כוללים מע"מ.</p>' +
+          '</div>' +
+        '</section>'
+    },
     '5g-max-2000': {
       title: '5G Max 2000GB NEXT Plus',
       price: '59.9 ₪ לחודש',

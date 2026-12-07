@@ -1045,6 +1045,39 @@ h1, h2, h3, h4 {
   }
 }
 
+.packages__row-title {
+  text-align: center;
+  font-size: clamp(1.3rem, 3.4vw, 1.7rem);
+  font-weight: 800;
+  color: var(--blue-deeper);
+  letter-spacing: -0.01em;
+  margin: 0 0 34px;
+}
+
+.packages__row-title span {
+  display: inline-block;
+  margin-inline-start: 8px;
+  padding: 4px 14px;
+  border-radius: var(--radius-full);
+  background: rgba(20, 86, 224, 0.10);
+  color: var(--blue-primary);
+  font-size: 0.6em;
+  font-weight: 700;
+  vertical-align: middle;
+}
+
+.packages__grid + .packages__row-title {
+  margin-top: 56px;
+}
+
+@media (min-width: 768px) {
+  .packages__grid--two {
+    grid-template-columns: repeat(2, 1fr);
+    max-width: calc((100% - 48px) * 2 / 3 + 24px);
+    margin-inline: auto;
+  }
+}
+
 .package-card {
   background: var(--white);
   border-radius: 20px;
