@@ -8,10 +8,10 @@
   var FONT_STEP = 10;
 
   var PACKAGE_DETAILS = {
-    /* מבצע לשבוע בלבד (מ-4/11 ו-5/11/2026) */
-    '400gb-extra-more': {
-      title: '400GB Extra More',
-      price: 'החל מ- 20 ₪ לחודש',
+    /* מסלולי המכר החדשים של פלאפון (מ-8/12/2026) */
+    'discount-4g-400': {
+      title: 'דיסקאונט דור 4 — 400GB',
+      price: 'החל מ- 25 ₪ לחודש',
       html:
         '<section class="modal__section">' +
           '<h3 class="modal__section-title">1. תנאי התוכנית</h3>' +
@@ -22,130 +22,83 @@
         '<section class="modal__section">' +
           '<h3 class="modal__section-title">2. מחיר</h3>' +
           '<div class="modal__section-text">' +
-            '<p>5 מנויים ב-100 ₪ לחודש</p>' +
-            '<p>למצטרפים מנוי 1 עד 4 — 29.9 ש"ח לחודש למנוי</p>' +
-            '<p>למצטרפים 5 מנויים ומעלה — 20 ש"ח לחודש למנוי</p>' +
-            '<p>לאחר שנה: 69.9 ₪ לחודש לכל מנוי</p>' +
+            '<p>4 מנויים ב-100 ₪ לחודש</p>' +
+            '<p>למצטרפים 1 עד 3 מנויים — 29.9 ש"ח לחודש למנוי</p>' +
+            '<p>ממנוי רביעי — 25 ש"ח לחודש למנוי</p>' +
+            '<p>המחיר לשנה. לאחר שנה: 69.9 ₪ לחודש לכל מנוי</p>' +
           '</div>' +
         '</section>' +
         '<section class="modal__section">' +
           '<h3 class="modal__section-title">3. פרטים נוספים</h3>' +
           '<div class="modal__section-text">' +
-            '<p>מבצע לשבוע בלבד</p>' +
+            '<p>למצטרפים חדשים</p>' +
             '<p>כרטיס SIM ללא עלות</p>' +
-            '<p class="modal__note">* כפופים לתנאי המבצע המעודכנים בחברת פלאפון. ללא התחייבות. מחירים כוללים מע"מ.</p>' +
+            '<p class="modal__note">* כפופים לתנאי המסלול המעודכנים בחברת פלאפון. ללא התחייבות. מחירים כוללים מע"מ.</p>' +
           '</div>' +
         '</section>'
     },
-    '1000gb-extra-more': {
-      title: '1000GB 5G Extra More',
-      price: 'החל מ- 25 ₪ לחודש',
+    'discount-5g-1000': {
+      title: 'דיסקאונט דור 5 — 1000GB',
+      price: 'החל מ- 33 ₪ לחודש',
       html:
         '<section class="modal__section">' +
           '<h3 class="modal__section-title">1. תנאי התוכנית</h3>' +
           '<div class="modal__section-text">' +
             '<p>התכנית כוללת 5000 דקות ו-SMS ו-1000GB בחודש. | גלישה בדור 5</p>' +
-            '<p>גלישה חופשית באפליקציות נבחרות</p>' +
           '</div>' +
         '</section>' +
         '<section class="modal__section">' +
           '<h3 class="modal__section-title">2. מחיר</h3>' +
           '<div class="modal__section-text">' +
-            '<p>4 מנויים ב-100 ₪ לחודש</p>' +
-            '<p>למצטרפים מנוי 1 — 39.9 ש"ח לחודש למנוי</p>' +
-            '<p>למצטרפים מנוי 2 — 35 ש"ח לחודש למנוי</p>' +
-            '<p>למצטרפים מנוי 3 — 33 ש"ח לחודש למנוי</p>' +
-            '<p>למצטרפים 4-5 מנויים ומעלה — 25 ש"ח לחודש למנוי</p>' +
-            '<p>לאחר שנה: 69.9 ₪ לחודש לכל מנוי</p>' +
+            '<p>3 מנויים ב-99 ₪ לחודש</p>' +
+            '<p>למצטרפים מנוי 1 — 39.9 ש"ח לחודש</p>' +
+            '<p>למצטרפים 2 מנויים — 35 ש"ח לחודש למנוי</p>' +
+            '<p>למצטרפים 3 מנויים ומעלה — 33 ש"ח לחודש למנוי</p>' +
+            '<p>המחיר לשנה. לאחר שנה: 69.9 ₪ לחודש לכל מנוי</p>' +
           '</div>' +
         '</section>' +
         '<section class="modal__section">' +
           '<h3 class="modal__section-title">3. פרטים נוספים</h3>' +
           '<div class="modal__section-text">' +
-            '<p>מבצע לשבוע בלבד</p>' +
+            '<p>למצטרפים חדשים</p>' +
             '<p>כרטיס SIM ללא עלות</p>' +
-            '<p class="modal__note">* כפופים לתנאי המבצע המעודכנים בחברת פלאפון. ללא התחייבות. מחירים כוללים מע"מ.</p>' +
+            '<p class="modal__note">* כפופים לתנאי המסלול המעודכנים בחברת פלאפון. ללא התחייבות. מחירים כוללים מע"מ.</p>' +
           '</div>' +
         '</section>'
     },
-    '4g-plus': {
-      title: '4G plus',
-      price: 'החל מ- 28 ₪ לחודש',
+    '5g-max-2000': {
+      title: '5G Max 2000GB NEXT Plus',
+      price: '59.9 ₪ לחודש',
       html:
         '<section class="modal__section">' +
           '<h3 class="modal__section-title">1. תנאי התוכנית</h3>' +
           '<div class="modal__section-text">' +
-            '<p>התכנית כוללת 3000 דקות, 3000 SMS ו-400GB בחודש.</p>' +
+            '<p>התכנית כוללת 5000 דקות ו-SMS ו-2000GB בחודש. | גלישה בדור 5</p>' +
+            '<p>גלישה חופשית באפליקציות AI ורשתות חברתיות</p>' +
+            '<p>תיעדוף בגלישה בדור 5 במצבי עומס</p>' +
           '</div>' +
         '</section>' +
         '<section class="modal__section">' +
           '<h3 class="modal__section-title">2. מחיר</h3>' +
           '<div class="modal__section-text">' +
-            '<p>למצטרפים מנוי 1 — 39.9 ש"ח לחודש למנוי</p>' +
-            '<p>למצטרפים מנוי 2 — 35 ש"ח לחודש למנוי</p>' +
-            '<p>למצטרפים מנוי 3 — 33 ש"ח לחודש למנוי</p>' +
-            '<p>למצטרפים מנוי 4 — 30 ש"ח לחודש למנוי</p>' +
-            '<p>למצטרפים מנוי 5 — 28 ש"ח לחודש למנוי</p>' +
-            '<p>מהחודש ה-13 יהיה התשלום 69.90 ₪ לחודש לכל מנוי</p>' +
+            '<p>59.9 ש"ח לחודש למנוי — מחיר קבוע ל-3 שנים</p>' +
+            '<p>לאחר 3 שנים: 69.9 ₪ לחודש</p>' +
           '</div>' +
         '</section>' +
         '<section class="modal__section">' +
-          '<h3 class="modal__section-title">3. פרטים נוספים</h3>' +
+          '<h3 class="modal__section-title">3. חבילת חו"ל כלולה</h3>' +
+          '<div class="modal__section-text">' +
+            '<p>כל חודש לשימוש בחו"ל: 3GB גלישה, 40 דקות ו-40 SMS</p>' +
+            '<p>גלישה במדינות נבחרות. דקות ו-SMS — בכל העולם</p>' +
+            '<p>החבילה מתחדשת כל חודש. עם סיום נפח הגלישה הכלול הגלישה תיעצר</p>' +
+            '<p>עם סיום הדקות הכלולות החיוב לפי תעריפון פלאפון חו"ל</p>' +
+          '</div>' +
+        '</section>' +
+        '<section class="modal__section">' +
+          '<h3 class="modal__section-title">4. פרטים נוספים</h3>' +
           '<div class="modal__section-text">' +
             '<p>כרטיס SIM ללא עלות</p>' +
-            '<p class="modal__note">* כפופים לתנאי המבצע המעודכנים בחברת פלאפון. ללא התחייבות. מחירים כוללים מע"מ.</p>' +
-          '</div>' +
-        '</section>'
-    },
-    'perfect': {
-      title: 'together 5G',
-      price: 'החל מ- 35 ₪ לחודש',
-      html:
-        '<section class="modal__section">' +
-          '<h3 class="modal__section-title">1. תנאי התוכנית</h3>' +
-          '<div class="modal__section-text">' +
-            '<p>התכנית כוללת 5000 דקות, 5000 SMS ו-500GB בחודש. | גלישה בדור 5</p>' +
-          '</div>' +
-        '</section>' +
-        '<section class="modal__section">' +
-          '<h3 class="modal__section-title">2. מחיר</h3>' +
-          '<div class="modal__section-text">' +
-            '<p>למצטרפים מנוי 1 — 39.9 ש"ח לחודש למנוי</p>' +
-            '<p>למצטרפים 2 מנויים ומעלה — 35 ש"ח לחודש למנוי</p>' +
-            '<p>מהחודש ה-13 יהיה התשלום 69.90 ₪ לחודש לכל מנוי</p>' +
-          '</div>' +
-        '</section>' +
-        '<section class="modal__section">' +
-          '<h3 class="modal__section-title">3. פרטים נוספים</h3>' +
-          '<div class="modal__section-text">' +
-            '<p>כרטיס SIM ללא עלות</p>' +
-            '<p class="modal__note">* כפופים לתנאי המבצע המעודכנים בחברת פלאפון. ללא התחייבות. מחירים כוללים מע"מ.</p>' +
-          '</div>' +
-        '</section>'
-    },
-    '5g-plus-new': {
-      title: '5G Plus NEW',
-      price: '39 ₪ לחודש',
-      html:
-        '<section class="modal__section">' +
-          '<h3 class="modal__section-title">1. תנאי התוכנית</h3>' +
-          '<div class="modal__section-text">' +
-            '<p>התכנית כוללת 5000 דקות, 5000 SMS ו-800GB בחודש. | גלישה בדור 5</p>' +
-          '</div>' +
-        '</section>' +
-        '<section class="modal__section">' +
-          '<h3 class="modal__section-title">2. מחיר</h3>' +
-          '<div class="modal__section-text">' +
-            '<p>39.9 ש"ח לחודש למנוי</p>' +
-            '<p>מהחודש ה-13 יהיה התשלום 59.90 ₪ לחודש לכל מנוי</p>' +
-          '</div>' +
-        '</section>' +
-        '<section class="modal__section">' +
-          '<h3 class="modal__section-title">3. פרטים נוספים</h3>' +
-          '<div class="modal__section-text">' +
-            '<p>כרטיס SIM ללא עלות</p>' +
-            '<p>הטבת 100 ש"ח לרכישה בפלאפון מוצרים שמחירם מ-599 ש"ח</p>' +
-            '<p class="modal__note">* כפופים לתנאי המבצע המעודכנים בחברת פלאפון. ללא התחייבות. מחירים כוללים מע"מ.</p>' +
+            '<p class="modal__note">* כפופים לתנאי המסלול המעודכנים בחברת פלאפון. ללא התחייבות. מחירים כוללים מע"מ.</p>' +
           '</div>' +
         '</section>'
     }
